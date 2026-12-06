@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="fakeme.png" width="1500px" height="450px" />
+  <img src="github.gif" width="600" />
 </p>
 
 <h1 align="center">Your friendly neighbourhood developer</h1>

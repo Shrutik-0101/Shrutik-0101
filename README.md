@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github.gif" width="600" />
+  <img src="github.gif" width="100%" />
 </p>
 
 <h1 align="center">Your friendly neighbourhood developer</h1>
